@@ -4,6 +4,7 @@
     ./autocmds.nix
     ./cmds.nix
     ./colorscheme.nix
+    ./compat.nix
     ./keys.nix
     ./opts.nix
     ./ftplugin.nix
